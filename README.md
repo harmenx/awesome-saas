@@ -19,6 +19,7 @@ Software as a service tools for productivity, marketing, development, design, an
 - [ClickUp](https://clickup.com) - Project management with flexible workflows.
 - [Trello](https://trello.com) - Visual task management for teams.
 - [Airtable](https://www.airtable.com) - Spreadsheet-database hybrid for organizing projects.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 
 ## Marketing & Growth
 
