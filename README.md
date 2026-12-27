@@ -27,6 +27,7 @@ Software as a service tools for productivity, marketing, development, design, an
 - [ConvertKit](https://kit.com) - Email marketing for creators.
 - [GetResponse](https://www.getresponse.com) - Email, landing pages, webinars.
 - [Buffer](https://buffer.com) - Social media scheduling and analytics.
+- [Sofia](https://www.sofia-post.com/en) - Draft and schedule social media posts from photos shared via WhatsApp.
 
 ## Development & IT
 
