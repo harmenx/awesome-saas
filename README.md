@@ -49,6 +49,7 @@ Software as a service tools for productivity, marketing, development, design, an
 - [Figma](https://www.figma.com) - Collaborative UI/UX design tool.
 - [Adobe Creative Cloud](https://www.adobe.com/creativecloud.html) - Professional creative apps.
 - [Loom](https://www.loom.com) - Video messaging for work and tutorials.
+- [LobbyClip](https://www.lobbyclip.com/) - Creates short AI duo videos from two photos of friends, couples, or pets.
 
 ## AI & Automation
 
